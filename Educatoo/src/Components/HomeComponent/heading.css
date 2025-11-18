@@ -1,0 +1,81 @@
+.discription {
+  color: #726f6f;
+  font-weight: 400;
+  font-size: 1.1rem;
+  line-height: 1.75rem;
+}
+.container1 {
+  display: grid;
+  margin: auto;
+  padding: 0.1rem;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1.875rem;
+}
+
+.contant {
+  text-align: center;
+  grid-column: 3 / span 8;
+}
+
+.contant h1 {
+  letter-spacing: 0;
+  margin: 0 0 0.5em;
+  font-size: 5.5rem;
+  line-height: 5.625rem;
+  font-weight: 500;
+}
+
+.contant h1 span {
+  grid-column: 2 / span 10;
+}
+
+.above-space {
+  margin: 5.9375rem auto;
+  margin-bottom: 7.125rem;
+}
+.color_gradent {
+  background: radial-gradient(circle, #7182ff 0, #3cff52 100%);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.button {
+  transition: box-shadow 280ms linear;
+  height: 4rem;
+  font-size: 1.25rem;
+  color: #fff;
+  min-width: 64px;
+  text-decoration: none;
+  letter-spacing: 0;
+  font-weight: 500;
+  margin-top: 5.9375rem;
+  padding: 2.59375rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background: #700f1a;
+  border-radius: 16px;
+}
+.button:hover {
+  background: transparent;
+  border: 2px solid white;
+  color: orange;
+  box-shadow: 0px 4px 20px #bdbbbb;
+}
+
+
+.selection-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.display-title-heading {
+  font: 400 2.5rem / 3rem  "Bree Serif", serif;;
+  letter-spacing: 0;
+  /* margin: 00.5rem; */
+  text-align: center;
+  display: grid;
+  /* grid-template-columns: repeat(12, 1fr); */
+}

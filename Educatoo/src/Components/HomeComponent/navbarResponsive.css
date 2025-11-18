@@ -1,0 +1,29 @@
+@media (max-width: 767px) {
+  .heading {
+    margin-top: 1rem;
+  }
+  .container1 {
+    row-gap: 2.5rem;
+
+    margin: 8.875rem auto;
+    display: flex;
+    flex-direction: column;
+  }
+  .menu {
+    display: flex;
+  }
+  .navigation ul {
+    display: none;
+  }
+  .navigation ul.active {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    /* background: #fff; */
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+}

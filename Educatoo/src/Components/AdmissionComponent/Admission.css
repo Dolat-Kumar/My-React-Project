@@ -1,0 +1,94 @@
+.heading {
+        text-align: center;
+        font-size: 3rem;
+        color: orange;
+      }
+      .admission-info {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      .admission-info p {
+        line-height: 1.6;
+        margin-bottom: 15px;
+
+      }
+      .admission-info ol {
+        margin-left: 20px;
+        margin-bottom: 15px;
+        line-height: 1.6;
+
+      }
+      .admission-info ol li {
+        margin-bottom: 10px;
+        color: orange;
+      }
+      .admission-info .li-color{
+        color: white;
+        font-weight: normal;
+      }
+      .admission-info span {
+        font-weight: bold;
+      }
+      .admissionform {
+        max-width: 600px;
+        margin: 20px auto;
+        padding: 20px;
+        border-radius: 8px;
+        border: 2px solid rgba(255, 255, 255, 0.452);
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      .admissionform h2 {
+        text-align: center;
+        color: orange;
+      }
+      .admissionform label {
+        display: block;
+        margin-top: 10px;
+      }
+      .admissionform input {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        box-sizing: border-box;
+      }
+      .submit {
+        margin-top: 15px;
+        background-color: #700f1a;
+        color: white;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+        border-radius: 4px;
+      }
+      .submit:hover {
+        background-color: #550b13;
+      }
+
+      #courseslsit {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        box-sizing: border-box;
+      }
+
+
+
+
+
+
+
+
+      @media (max-width:767px) {
+        .admissionform {
+          width: 90%;
+          padding: 10px;
+        }
+        
+        #courseslsit {
+          width: 100%;
+        }
+        
+      }

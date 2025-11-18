@@ -1,0 +1,59 @@
+.container1 {
+  max-width: 74.625rem;
+  display: grid;
+  margin: 5.9375rem auto;
+  gap: 1.5rem;
+  grid-template-columns: repeat(12, 1fr);
+}
+
+.Media {
+  grid-column: 5 / span 8;
+}
+
+.Icon {
+  height: 40px;
+  height: 40px;
+  font-weight: 200;
+}
+
+.heading1 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 2.5rem;
+  font-family: "Bree Serif", serif;
+  margin: 00.5em;
+}
+
+.relate_img {
+  /* position: relative; */
+  width: 100%;
+}
+
+.Content {
+  grid-column: 1 / span 4;
+  margin-top: 10%;
+}
+
+.Img {
+  border-radius: 1.5rem;
+  display: block;
+  inset: 0;
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+
+
+
+
+@media (max-width: 767px) {
+  .container1 {
+    row-gap: 2.5rem;
+    margin: 8.875rem auto;
+    display: flex;
+    flex-direction: column;
+    padding:20px;
+  }
+  
+}
